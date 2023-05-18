@@ -48,7 +48,7 @@ Center: 255, 255 (Blocks/Pixels)
 
 Red Line: Radius (255 blocks/pixels)
 
-Every line that extent was from center to the sides has resemblings 255-250 pixels (Not in corners)
+Every line that extent was from center to the sides has resembling 255-250 pixels (Not in corners)
 
 
 
