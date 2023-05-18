@@ -56,3 +56,6 @@ All Callbacks has 2 tables: call and csgoc
 ## Cs_Timer API
 * `ctimer.on_end_type(type)`: Modes: c4 (Currently one), sets other option for not random team select when it times out
 * `ctimer.disp_time(number)`: Returns Seconds converted to minutes
+* `ctimer.reset()`: Resets timer, with default time (seconds) and default color
+* `ctimer.pause()`: Resets timer and put 20 seconds and send a global message `Buy armor & rifles or pistols for the fight!`
+* `ctimer`: Global Table
