@@ -22,4 +22,4 @@
 ## Summary core commands
 * `s / summary`: Shows summary
 ## If map maker is on, map maker commands
-* `gui`: Shows the map maker GUI, see #MAPS below
+* `gui`: Shows the map maker GUI, see _[Maps section](https://github.com/EISHU92/csgo_minetest/wiki/Maps)_
