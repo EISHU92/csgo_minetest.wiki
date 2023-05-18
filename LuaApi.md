@@ -59,3 +59,8 @@ All Callbacks has 2 tables: call and csgoc
 * `ctimer.reset()`: Resets timer, with default time (seconds) and default color
 * `ctimer.pause()`: Resets timer and put 20 seconds and send a global message `Buy armor & rifles or pistols for the fight!`
 * `ctimer`: Global Table
+## Armor API
+* `armor.get_value(player)`: Returns `fleshy` value, 20-120, if player not specified returns 0
+* `armor.set_value(player, value)`: Sets armor value to player, if value is -1 is immortal, values must be 20 to 120, upgrades hud too
+* `armor.set_to_nil(player)`: **Test function** makes player immortal by using `armor.set_value(player, -1)` **May crash of not being supported**
+* `armor.upgrade_hud_armor(player)`: Upgrades the player hudbar armor
